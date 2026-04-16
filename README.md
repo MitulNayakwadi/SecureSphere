@@ -121,6 +121,8 @@ Full authentication system via Supabase:
 ---
 
 ## 📸 Screenshots
+<img width="1891" height="1019" alt="Screenshot_16-4-2026_16531_localhost" src="https://github.com/user-attachments/assets/99fd20bb-274f-4393-bdfb-d3dfce6eafeb" />
+<img width="1878" height="1003" alt="Screenshot_16-4-2026_165352_localhost" src="https://github.com/user-attachments/assets/5a04e81f-f455-4f79-8f37-a4ac0a46f89c" />
 
 > Screenshots show the dark-mode glassmorphism UI with cyan accents.
 
